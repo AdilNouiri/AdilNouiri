@@ -36,7 +36,7 @@ Five concrete problems from the things I build, and how I dealt with them.
 
 ### Open source
 
-- [keydrop](https://github.com/AdilNouiri/keydrop): stores a new API key in Bitwarden and sets it in Railway, Vercel or Cloudflare Pages in one command, without printing it.
+- [keydrop](https://github.com/AdilNouiri/keydrop): stores a new API key in Bitwarden and sets it in Railway, Vercel or Cloudflare Pages in one command, without printing it (early version).
 - [telegram-hub](https://github.com/AdilNouiri/telegram-hub): one gateway between Telegram bots and your apps, with routing and a TypeScript SDK.
 - [mail-kit](https://github.com/AdilNouiri/mail-kit): typed, themed transactional emails, with no runtime dependency.
 
