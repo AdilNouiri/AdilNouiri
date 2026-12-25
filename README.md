@@ -21,6 +21,12 @@
 
 SaaS, apps and tools I design, build and run end to end.
 
+- [Rankwisp](https://rankwisp.com/): finds what your buyers search on Google and ask on Reddit, then writes and publishes the articles.
+- [nineposts](https://nineposts.com/): write a post once, pick a time, and it goes out to your social networks.
+- [codedreels](https://codedreels.com/en/): a course for total beginners, to turn an idea into a vertical cartoon with an AI assistant.
+- [Talk Fiction](https://talkfiction.app/en): a thriller game you play by texting its characters.
+- [Majordome](https://majordomeapp.fr/en/): booking and deposits for beauty pros and barbers in France.
+
 ### Remote work
 
 Open to IT roles and projects, from back-end and front-end to mobile, infrastructure and automation.
@@ -39,4 +45,4 @@ Epitech graduate (Master's level, 2026).
 
 ---
 
-<p align="center"><em>Most of my work is private for now. Ask me for a demo.</em></p>
+<p align="center"><em>The code is mostly private. Ask me for a demo.</em></p>
